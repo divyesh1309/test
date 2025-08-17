@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+   
+</head>
+<body>
+
+    
+    <div class="container display-flex flex-column align-items-center justify-content-center">
+
+        <img src="img/todo-gif.gif" alt="Todo Icon" class="todo-icon">
+
+        <h1> Todo App</h1>
+
+        <form class="task-form form-input">
+            <input type="text" id="taskinput" placeholder="Add a new task" required>
+            <button type="button" class="btn" id="addtask" onclick="addtasktoList()">Add Task</button>
+        </form>
+
+        <ul id="tasklist" class="task-list">
+            <!-- Task items will be dynamically added here -->
+        </ul>
+    </div>
+
+     <script src='main.js'></script>
+</body>
+</html>
